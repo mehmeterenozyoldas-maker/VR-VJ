@@ -1,0 +1,7 @@
+{
+  "description": "Spectral Point Cloud visualizer using Three.js and Webcam feed.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "name": "Spectral Point Cloud"
+}
